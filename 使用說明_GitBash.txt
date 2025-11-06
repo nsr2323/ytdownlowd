@@ -1,0 +1,30 @@
+Git Bash 使用說明
+==================
+
+【重要】在 Git Bash 中執行批次檔時，請用引號包裹整個 URL：
+
+正確方式：
+----------
+./download_youtube.bat "https://www.youtube.com/watch?v=YdKRpTCqwyQ&t=5s"
+
+或
+
+cmd.exe //c download_youtube.bat "https://www.youtube.com/watch?v=YdKRpTCqwyQ&t=5s"
+
+
+錯誤方式（URL 會被截斷）：
+--------------------------
+./download_youtube.bat https://www.youtube.com/watch?v=YdKRpTCqwyQ&t=5s
+
+
+【使用步驟】
+----------
+1. 確保已下載 yt-dlp.exe 並放到此資料夾
+   → https://github.com/yt-dlp/yt-dlp/releases/latest
+
+2. 在 Git Bash 中執行（記得用引號）：
+   ./download_youtube.bat "https://www.youtube.com/watch?v=YdKRpTCqwyQ&t=5s"
+
+3. 或使用 Windows CMD（不需要引號）：
+   download_youtube.bat https://www.youtube.com/watch?v=YdKRpTCqwyQ&t=5s
+

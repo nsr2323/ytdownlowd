@@ -1,0 +1,25 @@
+快速開始指南
+============
+
+【最簡單的方式】
+1. 前往 https://yt5s.com/
+2. 貼上 YouTube 影片網址
+3. 選擇 1080p 格式
+4. 下載完成！
+
+
+【使用 yt-dlp（推薦）】
+1. 確保 yt-dlp.exe 已在此資料夾中
+   （如果沒有，請前往 https://github.com/yt-dlp/yt-dlp/releases/latest 下載）
+
+2. 雙擊 download_youtube.bat
+   - 會彈出視窗，提示您輸入 YouTube 影片網址
+   - 貼上網址後按 Enter 開始下載
+
+   或
+
+   在命令提示字元中執行（可直接帶網址參數）：
+   download_youtube.bat https://www.youtube.com/watch?v=你的影片ID
+
+3. 等待下載完成，影片會自動儲存在此資料夾
+
